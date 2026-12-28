@@ -3,7 +3,7 @@ package github
 import (
 	"testing"
 
-	"github.com/google/go-github/v92/github"
+	"github.com/google/go-github/v94/github"
 )
 
 func TestNewDocumentationSource(t *testing.T) {
